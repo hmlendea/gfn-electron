@@ -33,7 +33,7 @@ This document covers the guidelines and processes for contributing to this proje
 
 #### Prerequisites
 
-- Node.js 20 or later
+- Node.js 22.12.0 or later
 - npm
 
 #### Development Setup
