@@ -94,7 +94,7 @@ npm start
 ## 🖥️ System Requirements
 
 - **OS:** Linux
-- **Runtime:** Node.js 20 or later
+- **Runtime:** Node.js 22.12.0 or later
 - **Graphics:** GPU drivers with WebGL and hardware video decode support are recommended
 
 ## 📦 Installation
@@ -125,7 +125,7 @@ yay -S geforcenow-electron
 
 ### Requirements
 
-- [Node.js 20+](https://nodejs.org/)
+- [Node.js 22+](https://nodejs.org/)
 - [npm](https://www.npmjs.com/)
 
 ### Setup
@@ -159,10 +159,10 @@ npm start
 
 | Workflow | Purpose | What it does |
 |----------|---------|--------------|
-| [ Node.js CI ](https://github.com/hmlendea/gfn-electron/blob/master/.github/workflows/node.js.yml) | Install locked dependencies and package the application | Runs on pushes to and pull requests against `master`; sets up Node.js 20 with npm caching, installs with `npm ci`, and builds with `npm run build` |
-| [ GitHub Release ](https://github.com/hmlendea/gfn-electron/blob/master/.github/workflows/github-release.yml) | Build and publish release artefacts | Runs on published releases; sets up Node.js 20 with npm caching, installs with `npm ci`, builds with `npm run build`, and publishes the Linux ZIP and AppImage artefacts with `softprops/action-gh-release` |
-| [ Security ](https://github.com/hmlendea/gfn-electron/blob/master/.github/workflows/security.yml) | Static security analysis and vulnerable package detection | Runs on pushes to and pull requests against `master` and on a weekly schedule; sets up Node.js 20, installs with `npm ci`, checks for vulnerable packages with `npm audit`, and analyses JavaScript and TypeScript with CodeQL |
-| [ Release ](https://github.com/hmlendea/gfn-electron/blob/master/.github/workflows/release.yml) | Build and publish | Runs on pushes of `v*` tags; sets up Node.js 20 with npm caching, installs with `npm ci`, and builds and publishes with `npm run build` |
+| [ Node.js CI ](https://github.com/hmlendea/gfn-electron/blob/master/.github/workflows/node.js.yml) | Install locked dependencies and package the application | Runs on pushes to and pull requests against `master`; sets up Node.js 22 with npm caching, installs with `npm ci`, and builds with `npm run build` |
+| [ GitHub Release ](https://github.com/hmlendea/gfn-electron/blob/master/.github/workflows/github-release.yml) | Build and publish release artefacts | Runs on published releases; sets up Node.js 22 with npm caching, installs with `npm ci`, builds with `npm run build`, and publishes the Linux ZIP and AppImage artefacts with `softprops/action-gh-release` |
+| [ Security ](https://github.com/hmlendea/gfn-electron/blob/master/.github/workflows/security.yml) | Static security analysis and vulnerable package detection | Runs on pushes to and pull requests against `master` and on a weekly schedule; sets up Node.js 22, installs with `npm ci`, checks for vulnerable packages with `npm audit`, and analyses JavaScript and TypeScript with CodeQL |
+| [ Release ](https://github.com/hmlendea/gfn-electron/blob/master/.github/workflows/release.yml) | Build and publish | Runs on pushes of `v*` tags; sets up Node.js 22 with npm caching, installs with `npm ci`, and builds and publishes with `npm run build` |
 
 ## 🗂️ Project Structure
 
