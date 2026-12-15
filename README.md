@@ -1,6 +1,7 @@
 [![Donate](https://img.shields.io/badge/-%E2%99%A5%20Donate-%23ff69b4)](https://hmlendea.go.ro/funding)
 [![Latest Release](https://img.shields.io/github/v/release/hmlendea/gfn-electron)](https://github.com/hmlendea/gfn-electron/releases/latest)
 [![Build Status](https://github.com/hmlendea/gfn-electron/actions/workflows/node.js.yml/badge.svg)](https://github.com/hmlendea/gfn-electron/actions/workflows/node.js.yml)
+[![Security Scan](https://github.com/hmlendea/gfn-electron/actions/workflows/security.yml/badge.svg)](https://github.com/hmlendea/gfn-electron/actions/workflows/security.yml)
 [![License](https://img.shields.io/github/license/hmlendea/gfn-electron)](https://github.com/hmlendea/gfn-electron/blob/master/LICENSE.md)
 
 # GFN Electron
@@ -160,7 +161,8 @@ npm start
 |----------|---------|--------------|
 | [ Node.js CI ](https://github.com/hmlendea/gfn-electron/blob/master/.github/workflows/node.js.yml) | Install locked dependencies and package the application | Runs on pushes to and pull requests against `master`; sets up Node.js 20 with npm caching, installs with `npm ci`, and builds with `npm run build` |
 | [ GitHub Release ](https://github.com/hmlendea/gfn-electron/blob/master/.github/workflows/github-release.yml) | Build and publish release artefacts | Runs on published releases; sets up Node.js 20 with npm caching, installs with `npm ci`, builds with `npm run build`, and publishes the Linux ZIP and AppImage artefacts with `softprops/action-gh-release` |
-| [ CodeQL ](https://github.com/hmlendea/gfn-electron/blob/master/.github/workflows/codeql-analysis.yml) | Static security analysis | Runs on pushes to and pull requests against `master` and on a weekly schedule; analyses JavaScript and TypeScript |
+| [ Security ](https://github.com/hmlendea/gfn-electron/blob/master/.github/workflows/security.yml) | Static security analysis and vulnerable package detection | Runs on pushes to and pull requests against `master` and on a weekly schedule; sets up Node.js 20, installs with `npm ci`, checks for vulnerable packages with `npm audit`, and analyses JavaScript and TypeScript with CodeQL |
+| [ Release ](https://github.com/hmlendea/gfn-electron/blob/master/.github/workflows/release.yml) | Build and publish | Runs on pushes of `v*` tags; sets up Node.js 20 with npm caching, installs with `npm ci`, and builds and publishes with `npm run build` |
 
 ## 🗂️ Project Structure
 

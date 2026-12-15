@@ -7,6 +7,7 @@ This policy defines vulnerability reporting principles for this repository and c
 - [Supported Versions](#-supported-versions)
 - [Reporting a Vulnerability](#-reporting-a-vulnerability)
 - [Scope](#-scope)
+- [Automated Security Scanning](#automated-security-scanning)
 - [Disclosure Policy](#-disclosure-policy)
 - [Safe Harbour](#-safe-harbour)
 - [Recognition](#-recognition)
@@ -47,6 +48,14 @@ The subsequent report categories are in scope for this repository:
 The subsequent categories are out of scope unless explicitly stated to the contrary:
 - NVIDIA GeForce NOW backend, infrastructure, or account-system vulnerabilities
 - Security issues in unrelated third-party systems not maintained in this repository
+
+## 🔍 Automated Security Scanning
+
+This repository runs automated security scans weekly, and on every push to and pull request against `master`. The scan includes:
+- **CodeQL code analysis** of the JavaScript and TypeScript source, uploaded as SARIF results to GitHub Code Scanning.
+- **Vulnerable package detection** across npm dependencies with `npm audit`.
+
+Results are published to the [Security](https://github.com/hmlendea/gfn-electron/security) tab and the [Actions](https://github.com/hmlendea/gfn-electron/actions/workflows/security.yml) workflow page.
 
 ## 📢 Disclosure Policy
 
