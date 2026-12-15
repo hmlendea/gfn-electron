@@ -8,7 +8,8 @@
   "scripts": {
     "start": "electron .",
     "build": "electron-builder --publish never",
-    "release": "electron-builder --publish always"
+    "release": "electron-builder --publish always",
+    "test": "node --test"
   },
   "build": {
     "asar": false,
@@ -51,13 +52,13 @@
   "author": "Horațiu Mlendea <io.github.hmlendea.cnzq9@SimpleLogin.fr>",
   "license": "GPL-3.0",
   "devDependencies": {
-    "electron": "^45.0.0",
-    "electron-builder": "^26.15.3"
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0"
   },
   "dependencies": {
     "discord-rich-presence": "^0.0.8",
     "electron-localshortcut": "^3.2.1",
-    "electron-updater": "^6.3.9",
-    "find-process": "^1.4.10"
+    "electron-updater": "^6.8.11",
+    "find-process": "^1.4.11"
   }
 }
