@@ -61,7 +61,7 @@
   "overrides": {
     "@electron/asar": "^4.3.4",
     "glob": "^14.0.9",
-    "minimatch": "^11.0.13",
+    "minimatch": "^11.0.31",
     "node-gyp": "^13.2.0",
     "rimraf": "^6.1.5",
     "tar": "^8.1.8"
